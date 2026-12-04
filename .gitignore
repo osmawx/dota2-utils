@@ -1,0 +1,23 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets and local state
+.env
+.env.*
+!.env.example
+.local/
+
+# Common language artifacts
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+node_modules/
+dist/
+build/
+target/
+coverage/
+*.log
